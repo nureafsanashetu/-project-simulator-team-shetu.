@@ -1,12 +1,4 @@
 "# Implemented Features"
 
-\## T-01: User Registration System
-
-
-
-Create a user registration form where new users can register by providing their name, email, phone number, username, and password.
-
-
-
-Status: Implemented
+T-02: Bus Search and Route Information  Develop a feature that allows users to search for available buses and view their route information.  - Search for available buses. - Display bus route information. - Provide relevant bus details to users.  Status: Pending
 
