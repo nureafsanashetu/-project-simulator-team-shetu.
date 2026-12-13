@@ -10,3 +10,11 @@ Create a user registration form where new users can register by providing their 
 
 Status: Implemented
 
+
+## T-14: Reports & Analytics
+
+- View booking reports.
+- Display revenue information.
+- Show bus and route statistics.
+
+Status: Implemented
