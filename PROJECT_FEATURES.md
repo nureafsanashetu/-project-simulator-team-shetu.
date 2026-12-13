@@ -10,3 +10,10 @@ Create a user registration form where new users can register by providing their 
 
 Status: Implemented
 
+
+## T-15: Settings Module
+
+- Update user profile information.
+- Change account password.
+- Manage notification preferences.
+- Provide logout options.
